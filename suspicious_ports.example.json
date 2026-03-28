@@ -1,0 +1,135 @@
+{
+  "suspicious_ports": {
+    "23": {
+      "service": "Telnet (Insecure)",
+      "severity": "CRITICAL"
+    },
+    "21": {
+      "service": "FTP (Insecure)",
+      "severity": "WARNING"
+    },
+    "4444": {
+      "service": "Metasploit/Malware C2",
+      "severity": "CRITICAL"
+    },
+    "1337": {
+      "service": "WASTE/Malware",
+      "severity": "CRITICAL"
+    },
+    "31337": {
+      "service": "Back Orifice (Malware)",
+      "severity": "CRITICAL"
+    },
+    "12345": {
+      "service": "NetBus (Malware)",
+      "severity": "CRITICAL"
+    },
+    "6667": {
+      "service": "IRC (Potential Botnet C2)",
+      "severity": "WARNING"
+    },
+    "6881": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "6882": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "6883": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "6884": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "6885": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "6886": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "6887": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "6888": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "6889": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "51413": {
+      "service": "BitTorrent",
+      "severity": "WARNING"
+    },
+    "3333": {
+      "service": "Cryptocurrency Mining",
+      "severity": "WARNING"
+    },
+    "8333": {
+      "service": "Bitcoin",
+      "severity": "WARNING"
+    },
+    "9000": {
+      "service": "Cryptocurrency Mining",
+      "severity": "WARNING"
+    },
+    "3389": {
+      "service": "RDP (Remote Desktop - Verify Expected)",
+      "severity": "WARNING"
+    },
+    "445": {
+      "service": "SMB (Verify Internal Only)",
+      "severity": "WARNING"
+    },
+    "135": {
+      "service": "MS-RPC (Should be Internal Only)",
+      "severity": "WARNING"
+    },
+    "139": {
+      "service": "NetBIOS (Should be Internal Only)",
+      "severity": "WARNING"
+    }
+  },
+  "known_ports": {
+    "80": "HTTP (Web)",
+    "443": "HTTPS (Secure Web)",
+    "53": "DNS",
+    "22": "SSH",
+    "25": "SMTP (Email)",
+    "110": "POP3 (Email)",
+    "143": "IMAP (Email)",
+    "993": "IMAPS (Secure Email)",
+    "995": "POP3S (Secure Email)",
+    "465": "SMTPS (Secure Email)",
+    "587": "SMTP Submission",
+    "5223": "Apple Push (iMessage/FaceTime)",
+    "5228": "Google Push (Android)",
+    "1935": "RTMP (Streaming)",
+    "554": "RTSP (Streaming)",
+    "8080": "HTTP Proxy/Alt HTTP",
+    "3478": "STUN (VoIP/Video)",
+    "3479": "STUN (VoIP/Video)",
+    "5060": "SIP (VoIP)",
+    "5061": "SIP TLS (VoIP)",
+    "27015": "Steam Gaming",
+    "27016": "Steam Gaming",
+    "3074": "Xbox Live",
+    "3075": "Xbox Live",
+    "3544": "Xbox Live",
+    "53": "DNS",
+    "123": "NTP (Time Sync)",
+    "3659": "Apple HomeKit",
+    "2350": "Roku",
+    "8008": "Chromecast",
+    "8009": "Chromecast",
+    "1900": "UPnP/SSDP (Smart Home)",
+    "5353": "mDNS (Device Discovery)"
+  }
+}
